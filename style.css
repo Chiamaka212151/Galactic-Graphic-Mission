@@ -1,0 +1,47 @@
+/* Styles the overall page with a dark space theme */
+body {
+  /* Sets a dark space background color */
+  background-color: #0b0c2a;
+
+  /* Sets default text color to white */
+  color: #ffffff;
+
+  /* Uses a clean, readable font */
+  font-family: Arial, sans-serif;
+
+  /* Centers content on the page */
+  text-align: center;
+
+  /* Adds spacing around the edges */
+  margin: 0;
+  padding: 20px;
+}
+
+/* Styles the main title */
+h1 {
+  /* Sets a bright gold/yellow color like your title slide */
+  color: #ffd700;
+}
+
+/* Styles the mission prompt box */
+#missionPrompt {
+  /* Adds a dark blue background and glowing border */
+  background-color: #161b40;
+  border: 2px solid #00f0ff;
+  border-radius: 10px;
+  padding: 15px;
+  max-width: 600px;
+  margin: 15px auto;
+}
+/* Styles the coordinate plane canvas */
+#gameGrid {
+  /* Dark space background inside the grid */
+  background-color: #07081c;
+
+  /* Glowing blue border matching your presentation design */
+  border: 3px solid #00aaff;
+  border-radius: 12px;
+  box-shadow: 0 0 15px #00aaff;
+  display: block;
+  margin: 20px auto;
+}
