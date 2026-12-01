@@ -28,6 +28,15 @@
     <p id="missionPrompt">Find the slope and y-intercept, then write the equation of the line.</p>
     <!-- Coordinate grid area where the spaceship and alien will be drawn -->
     <canvas id="gameGrid" width="450" height="450"></canvas>
+    <!-- Equation of the Line input box from your presentation slides -->
+    <div id="equationBox">
+      <label for="equationInput"><strong>Equation of the Line: y = </strong></label>
+      <input type="text" id="equationInput" placeholder="e.g. 4/3x-7">
+      <button id="fireBtn">Fire Laser</button>
+    </div>
+
+    <!-- Displays feedback when the player submits an answer -->
+    <p id="feedbackMessage"></p>
   </div>
 </body>
 </html>

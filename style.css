@@ -45,3 +45,43 @@ h1 {
   display: block;
   margin: 20px auto;
 }
+/* Styles the Equation of the Line box */
+#equationBox {
+  background-color: #ffffff;
+  color: #0b0c2a;
+  border: 3px solid #00f0ff;
+  border-radius: 12px;
+  padding: 15px;
+  max-width: 450px;
+  margin: 15px auto;
+  font-size: 18px;
+}
+
+/* Styles the text input where the user types mx + b */
+#equationInput {
+  padding: 8px;
+  font-size: 16px;
+  border: 2px solid #0b0c2a;
+  border-radius: 6px;
+  width: 140px;
+}
+
+/* Styles the Fire Laser submit button */
+#fireBtn {
+  background-color: #ffd700;
+  color: #0b0c2a;
+  font-weight: bold;
+  font-size: 16px;
+  padding: 8px 15px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-left: 8px;
+}
+
+/* Styles the feedback message text */
+#feedbackMessage {
+  font-size: 18px;
+  font-weight: bold;
+  min-height: 24px;
+}
