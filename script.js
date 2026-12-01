@@ -86,3 +86,44 @@ function drawMission() {
 // OUTPUT:
 // Runs the function to draw the first mission when the page loads
 drawMission();
+// VARIABLES:
+// Gets the input box, button, and feedback paragraph from index.html
+const equationInput = document.getElementById("equationInput");
+const fireBtn = document.getElementById("fireBtn");
+const feedbackMessage = document.getElementById("feedbackMessage");
+
+// FUNCTION:
+// Checks the player's equation when the Fire Laser button is clicked
+function checkAnswer() {
+  // Gets what the user typed, removes extra spaces, and makes 'X' lowercase
+  let playerAnswer = equationInput.value.replace(/\s+/g, "").toLowerCase();
+
+  // Gets the correct equation for the current mission
+  let correctAnswer = missions[currentMission].equation;
+
+  // CONDITIONAL:
+  // Compares the player's answer to the correct answer
+  if (playerAnswer === correctAnswer) {
+    feedbackMessage.textContent = "Direct hit! Alien defeated!";
+    feedbackMessage.style.color = "#00ff88";
+
+    // Moves to the next mission in the array
+    currentMission++;
+
+    // Checks if there are still missions left
+    if (currentMission < missions.length) {
+      // Clears the input box and draws the next mission after 1.5 seconds
+      equationInput.value = "";
+      setTimeout(drawMission, 1500);
+    } else {
+      feedbackMessage.textContent = "Mission Complete! You stopped the alien invasion!";
+    }
+  } else {
+    feedbackMessage.textContent = "Missed! Check your slope (rise/run) and y-intercept.";
+    feedbackMessage.style.color = "#ff4d4d";
+  }
+}
+
+// EVENT LISTENER:
+// Runs the checkAnswer function whenever the player clicks Fire Laser
+fireBtn.addEventListener("click", checkAnswer);
