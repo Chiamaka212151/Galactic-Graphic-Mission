@@ -124,6 +124,3 @@ function checkAnswer() {
   }
 }
 
-// EVENT LISTENER:
-// Runs the checkAnswer function whenever the player clicks Fire Laser
-fireBtn.addEventListener("click", checkAnswer);
