@@ -86,11 +86,44 @@ function drawMission() {
 // OUTPUT:
 // Runs the function to draw the first mission when the page loads
 drawMission();
+
 // VARIABLES:
 // Gets the input box, button, and feedback paragraph from index.html
 const equationInput = document.getElementById("equationInput");
 const fireBtn = document.getElementById("fireBtn");
 const feedbackMessage = document.getElementById("feedbackMessage");
+
+// FUNCTION:
+// Draws a glowing laser line across the entire -9 to 9 grid using y = mx + b
+function drawLaser() {
+  // Gets the current mission's spaceship and alien coordinates
+  let mission = missions[currentMission];
+
+  // Calculates the slope (rise / run) and y-intercept (b)
+  let slope = (mission.alienY - mission.shipY) / (mission.alienX - mission.shipX);
+  let yIntercept = mission.shipY;
+
+  // Calculates the y-values at the left edge (x = -9) and right edge (x = 9)
+  let startY = slope * -9 + yIntercept;
+  let endY = slope * 9 + yIntercept;
+
+  // Keeps the laser line clipped inside the -9 to 9 grid box
+  ctx.save();
+  ctx.beginPath();
+  ctx.rect(toPixelX(-9), toPixelY(9), toPixelX(9) - toPixelX(-9), toPixelY(-9) - toPixelY(9));
+  ctx.clip();
+
+  // Sets the laser color and thickness
+  ctx.strokeStyle = "#00ff88";
+  ctx.lineWidth = 4;
+
+  // Draws the full line from x = -9 to x = 9
+  ctx.beginPath();
+  ctx.moveTo(toPixelX(-9), toPixelY(startY));
+  ctx.lineTo(toPixelX(9), toPixelY(endY));
+  ctx.stroke();
+  ctx.restore();
+}
 
 // FUNCTION:
 // Checks the player's equation when the Fire Laser button is clicked
@@ -106,6 +139,9 @@ function checkAnswer() {
   if (playerAnswer === correctAnswer) {
     feedbackMessage.textContent = "Direct hit! Alien defeated!";
     feedbackMessage.style.color = "#00ff88";
+
+    // Draws the laser beam hitting the alien before advancing
+    drawLaser();
 
     // Moves to the next mission in the array
     currentMission++;
@@ -124,3 +160,6 @@ function checkAnswer() {
   }
 }
 
+// EVENT LISTENER:
+// Runs the checkAnswer function whenever the player clicks Fire Laser
+fireBtn.addEventListener("click", checkAnswer);
