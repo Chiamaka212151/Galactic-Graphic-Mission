@@ -20,7 +20,36 @@
 <body>
   <!-- Application features will be added here -->
    <!-- Main container for the game -->
-  <div id="gameContainer">
+    <!-- Slide 2: Title & Mission Briefing Screen -->
+  <div id="briefingScreen">
+    <!-- Game Title from Slide 2 -->
+    <h1 class="game-title">GALACTIC GRAPHIC MISSION</h1>
+
+    <!-- Mission Briefing Box from Slide 2 -->
+    <div class="briefing-box">
+      <h2 class="banner-label">MISSION BRIEFING</h2>
+      <p>
+        A group of aliens has arrived on Earth and plans to
+        <span class="highlight">take over the planet!</span><br>
+        The President needs <span class="highlight">YOU</span> to save the day!
+      </p>
+    </div>
+
+    <!-- Your Mission Box from Slide 2 -->
+    <div class="mission-box">
+      <h2 class="banner-label">YOUR MISSION:</h2>
+      <p>
+        Use graphing linear equations to track the aliens, complete each mission, and
+        <span class="highlight">stop the invasion!</span>
+      </p>
+    </div>
+
+    <!-- Starts the mission and reveals the coordinate grid -->
+    <button id="startMissionBtn">Start Mission</button>
+  </div>
+
+  <!-- Main container for the game (hidden until Start Mission is clicked) -->
+  <div id="gameContainer" style="display: none;">
     <!-- Displays the application's main title -->
     <h1>Galactic Graphic Mission</h1>
 

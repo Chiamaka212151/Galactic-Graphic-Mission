@@ -85,3 +85,69 @@ h1 {
   font-weight: bold;
   min-height: 24px;
 }
+/* Styles the Slide 2 Title & Mission Briefing Screen */
+#briefingScreen {
+  max-width: 650px;
+  margin: 30px auto;
+  padding: 25px;
+  background: radial-gradient(circle at top, #1b1464, #090a1f);
+  border: 3px solid #00d4ff;
+  border-radius: 16px;
+  box-shadow: 0 0 25px rgba(0, 212, 255, 0.4);
+  text-align: center;
+  color: #ffffff;
+}
+
+/* Main Galactic Graphic Mission title */
+.game-title {
+  font-size: 2.2rem;
+  color: #ffcc00;
+  text-shadow: 0 0 10px #ff00cc, 2px 2px 0 #0055ff;
+  margin-bottom: 20px;
+}
+
+/* Briefing and Mission cards */
+.briefing-box,
+.mission-box {
+  background-color: rgba(10, 15, 45, 0.85);
+  border: 2px solid #00d4ff;
+  border-radius: 12px;
+  padding: 15px 20px;
+  margin-bottom: 18px;
+}
+
+/* Gold header banners from Slide 2 */
+.banner-label {
+  display: inline-block;
+  background: linear-gradient(90deg, #ffb700, #ffe600);
+  color: #090a1f;
+  font-size: 1rem;
+  font-weight: bold;
+  padding: 5px 18px;
+  border-radius: 8px;
+  margin-top: 0;
+  margin-bottom: 10px;
+}
+
+/* Yellow highlighted phrases from Slide 2 */
+.highlight {
+  color: #ffe600;
+  font-weight: bold;
+}
+
+/* Start Mission button */
+#startMissionBtn {
+  background: linear-gradient(90deg, #00ff88, #00d4ff);
+  color: #090a1f;
+  font-size: 1.15rem;
+  font-weight: bold;
+  padding: 12px 30px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  margin-top: 8px;
+}
+
+#startMissionBtn:hover {
+  transform: scale(1.05);
+}

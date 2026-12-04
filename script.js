@@ -163,3 +163,19 @@ function checkAnswer() {
 // EVENT LISTENER:
 // Runs the checkAnswer function whenever the player clicks Fire Laser
 fireBtn.addEventListener("click", checkAnswer);
+// VARIABLES:
+// Gets the briefing screen, game container, and Start Mission button
+const briefingScreen = document.getElementById("briefingScreen");
+const gameContainer = document.getElementById("gameContainer");
+const startMissionBtn = document.getElementById("startMissionBtn");
+
+// FUNCTION:
+// Hides the Mission Briefing screen and reveals the coordinate grid game
+function startMission() {
+  briefingScreen.style.display = "none";
+  gameContainer.style.display = "block";
+}
+
+// EVENT LISTENER:
+// Runs startMission when the player clicks Start Mission
+startMissionBtn.addEventListener("click", startMission);
